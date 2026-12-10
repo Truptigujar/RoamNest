@@ -1,0 +1,581 @@
+/* ---------- 1. Basic settings for the whole page ---------- */
+* {
+  box-sizing: border-box;   /* makes sizes easier to control */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #222222;
+  background: #f3f8fc;      /* page background: very light blue */
+}
+
+a {
+  color: #1b6ca8;           /* link color: blue */
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+/* The box keeps the content in the middle of the screen */
+.box {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- 2. Header and menu ---------- */
+header {
+  background: #0f3057;      /* dark navy blue */
+}
+
+header .box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.logo {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a,
+nav button {
+  color: #d4e6f7;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: none;
+  border: 0;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+/* Color when you move the mouse over a link, or for the current page */
+nav a:hover,
+nav button:hover,
+nav .active {
+  background: #1b4a7a;
+  color: white;
+}
+
+/* The Menu button is hidden on big screens */
+#menuButton {
+  display: none;
+  color: white;
+  background: none;
+  border: 1px solid #5f8fbf;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ---------- 3. Places dropdown ---------- */
+.dropdown {
+  position: relative;
+}
+
+/* The list is hidden until you click "Places" */
+.dropdown-list {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 190px;
+  background: white;
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+/* JavaScript adds the word "show" to open the list */
+.dropdown-list.show {
+  display: block;
+}
+
+.dropdown-list a {
+  display: block;
+  color: #222222;
+}
+
+.dropdown-list a:hover,
+.dropdown-list a.active {
+  background: #e3eef7;
+  color: #222222;
+}
+
+/* ---------- 4. Big top banners ---------- */
+.hero {
+  background-color: #0f3057;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 110px 0;
+  background-image:
+    linear-gradient(rgba(15, 48, 87, 0.55), rgba(15, 48, 87, 0.55)),
+    url("image/hero.jpg");
+}
+
+.hero h1 {
+  font-size: 44px;
+  max-width: 600px;
+}
+
+.hero p {
+  max-width: 550px;
+  font-size: 19px;
+  color: #cfe0f1;
+}
+
+.page-title {
+  background: #0f3057;
+  color: white;
+  padding: 40px 0;
+}
+
+.page-title h1 {
+  font-size: 34px;
+  margin-bottom: 6px;
+}
+
+.page-title p {
+  margin: 0;
+  color: #cfe0f1;
+}
+
+/* ---------- 5. Buttons and sections ---------- */
+.button {
+  display: inline-block;
+  background: #f5a623;      /* orange */
+  color: #222222;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.button.outline {
+  background: none;
+  color: white;
+  border: 2px solid #5f8fbf;
+}
+
+.section {
+  padding: 45px 0;
+}
+
+.gray {
+  background: #e3eef7;      /* light blue section */
+}
+
+.text {
+  max-width: 650px;
+}
+
+.space-top {
+  margin-top: 40px;
+}
+
+/* ---------- 6. Cards ---------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;   /* cards move to the next line when there is no space */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  flex: 1 1 240px;   /* each card is at least 240px wide */
+  background: white;
+  border: 1px solid #d0e0ee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 16px 18px 20px;
+}
+
+/* Colored boxes used in place of photos */
+.pic {
+  height: 170px;
+  background: #1b6ca8;
+  background-size: cover;
+  background-position: center;
+}
+
+.bali {
+  background: #e0a030;
+}
+
+.ooty {
+  background: #4f8f55;
+}
+
+.coorg {
+  background: #7a5a3a;
+}
+
+/* ---------- 7. Travel guide page ---------- */
+.choose {
+  margin-bottom: 25px;
+}
+
+.choose select {
+  margin-top: 6px;
+  padding: 10px;
+  font-size: 17px;
+  border: 1px solid #9fb8d0;
+  border-radius: 8px;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.fact {
+  flex: 1 1 220px;
+  background: white;
+  border-left: 5px solid #1b6ca8;
+  padding: 10px 14px;
+}
+
+/* ---------- 8. Profile page ---------- */
+.profile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: #1b6ca8;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+/* ---------- 9. Travel news page ---------- */
+.news-item {
+  background: white;
+  border: 1px solid #d0e0ee;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.news-item h3 {
+  margin: 4px 0 6px;
+}
+
+.tag {
+  font-size: 14px;
+  color: #556677;
+}
+
+/* ---------- 10. Footer ---------- */
+footer {
+  background: #0f3057;
+  color: #b8cfe6;
+  padding: 40px 0 20px;
+  font-size: 15px;
+}
+
+footer h3 {
+  color: white;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+footer a {
+  display: block;           /* puts each link on its own line */
+  color: #b8cfe6;
+  text-decoration: none;
+  padding: 2px 0;
+}
+
+footer a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-part {
+  flex: 1 1 220px;
+}
+
+.copyright {
+  border-top: 1px solid #2c4d78;
+  margin-top: 25px;
+  padding-top: 15px;
+  text-align: center;
+}
+
+/* ---------- 11. Small screens (phones) ---------- */
+@media (max-width: 700px) {
+  #menuButton {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding-bottom: 10px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav button {
+    text-align: left;
+  }
+
+  .dropdown-list {
+    position: static;
+    background: none;
+    box-shadow: none;
+    padding: 0 0 0 14px;
+  }
+
+  .dropdown-list a {
+    color: #d4e6f7;
+  }
+
+  .dropdown-list a:hover,
+  .dropdown-list a.active {
+    background: #1b4a7a;
+    color: white;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
+/* ---------- 12. Clickable place cards and back link ---------- */
+.card-link {
+  flex: 1 1 240px;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-link .card {
+  height: 100%;
+}
+
+.card-link:hover .card {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.more {
+  color: #1b6ca8;
+  font-weight: bold;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #cfe0f1;
+}
+
+/* ---------- 13. My experience section ---------- */
+.experience {
+  background: white;
+  border-left: 5px solid #f5a623;
+  border-radius: 6px;
+  padding: 20px 24px;
+  max-width: 700px;
+}
+
+.experience img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* ---------- 14. Pictures ----------
+   The pictures are in the "image" folder. To use your own photo, put it in
+   that folder and change the file name here or in the HTML (for example
+   change bali-terraces.jpg to bali-terraces.jpg). */
+
+/* Picture on top of the place cards (Places to visit page) */
+.pic.bali {
+  background-image: url("image/bali-statue.jpg");
+  background-size: cover;
+  background-position: center 25%;
+  background-repeat: no-repeat;
+}
+
+.pic.ooty {
+  background-image: url("image/ooty-tea.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.coorg {
+  background-image: url("image/coorg-coffee.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Picture for each dish (Food page) */
+.pic.f-nasigoreng {
+  background-image: url("image/bali-nasigoreng.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-sate {
+  background-image: url("image/bali-sate.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-babi {
+  background-image: url("image/bali-babiguling.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-varkey {
+  background-image: url("image/ooty-varkey.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-chocolate {
+  background-image: url("image/ooty-chocolate.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-tea {
+  background-image: url("image/ooty-teacup.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-pandi {
+  background-image: url("image/coorg-pandi.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-akki {
+  background-image: url("image/coorg-akki.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.pic.f-coffee {
+  background-image: url("image/coorg-cup.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Big picture at the top of the Bali, Ooty and Coorg pages */
+.page-title.banner-bali,
+.page-title.banner-ooty,
+.page-title.banner-coorg {
+  padding: 80px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.page-title.banner-bali {
+  background-image:
+    linear-gradient(rgba(15, 48, 87, 0.5), rgba(15, 48, 87, 0.5)),
+    url("image/bali-statue.jpg");
+  background-position: center 22%;
+}
+
+.page-title.banner-ooty {
+  background-image:
+    linear-gradient(rgba(15, 48, 87, 0.5), rgba(15, 48, 87, 0.5)),
+    url("image/ooty-tea.jpg");
+}
+
+.page-title.banner-coorg {
+  background-image:
+    linear-gradient(rgba(15, 48, 87, 0.5), rgba(15, 48, 87, 0.5)),
+    url("image/coorg-coffee.jpg");
+}
+
+/* Rows of pictures with a short caption */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.gallery figure {
+  flex: 1 1 230px;
+  margin: 0;
+  background: white;
+  border: 1px solid #d0e0ee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.gallery figcaption {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #556677;
+}

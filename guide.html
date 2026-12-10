@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel guide | RoamNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="box">
+    <a class="logo" href="index.html">RoamNest</a>
+    <button id="menuButton">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <div class="dropdown">
+        <button id="placesButton" class="active">Places ▾</button>
+        <div id="placesList" class="dropdown-list">
+          <a href="places.html">Places to visit</a>
+          <a href="food.html">Food</a>
+          <a href="guide.html" class="active">Travel guide</a>
+          <!--<a href="news.html">Travel news</a>-->
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="box">
+    <h1>Travel guide</h1>
+    <p>Choose a place from the list to see the key details and places to visit.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="box">
+
+    <!-- The dropdown list of places -->
+    <div class="choose">
+      <label for="placeSelect"><strong>Choose a place:</strong></label><br>
+      <select id="placeSelect">
+        <option value="bali">Bali, Indonesia</option>
+        <option value="ooty">Ooty, Tamil Nadu</option>
+        <option value="coorg">Coorg, Karnataka</option>
+      </select>
+    </div>
+
+    <!-- ================= BALI ================= -->
+    <div id="bali">
+      <h2>Bali, Indonesia</h2>
+      <p class="text">An island of temples, rice terraces, surf beaches and cafes. Spend a few days inland and a few on the coast.</p>
+
+      <div class="gallery">
+      <figure><img src="image/bali-terraces.jpg" alt="Green rice terraces in Bali"><figcaption>Rice terraces near Ubud</figcaption></figure>
+      <figure><img src="image/bali-temple.jpg" alt="A Balinese temple gate and tiered shrine"><figcaption>A temple gate and tiered shrine</figcaption></figure>
+    </div>
+
+      <div class="facts">
+        <div class="fact"><strong>Best time</strong><br>April to October, the drier months</div>
+        <div class="fact"><strong>How to reach</strong><br>Fly to Denpasar (DPS), often with a stop</div>
+        <div class="fact"><strong>Stay</strong><br>Ubud for culture, Canggu for cafes, Uluwatu for cliffs</div>
+        <div class="fact"><strong>Check first</strong><br>Visa and entry rules before you book</div>
+      </div>
+
+      <h3>Places to visit in Bali</h3>
+      <div class="facts">
+        <div class="fact"><strong>Ubud and Monkey Forest</strong><br>The cultural centre of Bali. Visit the Sacred Monkey Forest, the palace and the art market.</div>
+        <div class="fact"><strong>Rice terraces</strong><br>Green terraced fields at Tegallalang and Jatiluwih. Good for photos.</div>
+        <div class="fact"><strong>Uluwatu Temple</strong><br>A sea temple on a high cliff. Go in the late afternoon for sunset views.</div>
+        <div class="fact"><strong>Mount Batur</strong><br>An active volcano with a popular sunrise trek and a lake at its foot.</div>
+        <div class="fact"><strong>Nusa Penida</strong><br>A nearby island with dramatic coastline views. Reach it by boat.</div>
+        <div class="fact"><strong>Tanah Lot</strong><br>A famous temple on a rock by the sea.</div>
+        <div class="fact"><strong>Ulun Danu Bratan Temple</strong><br>One of the best-known temples in Bali, built beside a lake.</div>
+        <div class="fact"><strong>Tirta Empul</strong><br>A holy water temple where people take part in purification rituals.</div>
+        <div class="fact"><strong>Sekumpul Waterfall</strong><br>A tall waterfall in North Bali, reached by a short walk.</div>
+        <div class="fact"><strong>Seminyak and Canggu</strong><br>Beaches, cafes and sunsets. Canggu is also popular for surfing.</div>
+      </div>
+    </div>
+
+    <!-- ================= OOTY ================= -->
+    <div id="ooty">
+      <h2>Ooty, Tamil Nadu</h2>
+      <p class="text">A hill station in the Nilgiris with tea gardens, cool weather and a heritage mountain railway.</p>
+
+      <div class="gallery">
+      <figure><img src="image/ooty-tea.jpg" alt="Tea gardens covering the Nilgiri hills"><figcaption>Tea gardens on the hills</figcaption></figure>
+      <figure><img src="image/ooty-train.jpg" alt="The blue Nilgiri Mountain Railway train"><figcaption>The Nilgiri Mountain Railway</figcaption></figure>
+    </div>
+
+      <div class="facts">
+        <div class="fact"><strong>Best time</strong><br>October to June; summer is busiest</div>
+        <div class="fact"><strong>How to reach</strong><br>Nearest airport is Coimbatore; roads from Mysuru and Coimbatore</div>
+        <div class="fact"><strong>Stay</strong><br>Near the lake or in a tea-estate homestay</div>
+        <div class="fact"><strong>Pack</strong><br>A light jacket, even in summer</div>
+      </div>
+
+      <h3>Places to visit in Ooty</h3>
+      <div class="facts">
+        <div class="fact"><strong>Ooty Lake</strong><br>A man-made lake surrounded by trees. You can go boating here.</div>
+        <div class="fact"><strong>Government Botanical Garden</strong><br>A large garden set up in 1847, with many plants and flowers.</div>
+        <div class="fact"><strong>Doddabetta Peak</strong><br>The highest peak in Tamil Nadu. Go early in the morning for clear views.</div>
+        <div class="fact"><strong>Rose Garden</strong><br>One of the largest rose gardens in India. Roses bloom best from April to June.</div>
+        <div class="fact"><strong>Nilgiri Mountain Railway</strong><br>A scenic toy train ride from Mettupalayam to Ooty. It is a UNESCO World Heritage Site.</div>
+        <div class="fact"><strong>Tea Museum and Factory</strong><br>Learn how tea is made and buy fresh tea to take home.</div>
+        <div class="fact"><strong>Pykara Lake and Falls</strong><br>A calm lake and waterfalls about 20 km from Ooty.</div>
+        <div class="fact"><strong>Emerald Lake</strong><br>A quiet lake about 20 km from Ooty, away from the usual crowds.</div>
+        <div class="fact"><strong>Mudumalai National Park</strong><br>A forest reserve for wildlife and bird watching.</div>
+        <div class="fact"><strong>St. Stephen’s Church</strong><br>A colonial-era church that shows the old British side of Ooty.</div>
+      </div>
+    </div>
+
+    <!-- ================= COORG ================= -->
+    <div id="coorg">
+      <h2>Coorg (Kodagu), Karnataka</h2>
+      <p class="text">Coffee plantations, waterfalls and rolling green hills, and an easy road trip from Bengaluru or Mysuru.</p>
+
+      <div class="gallery">
+      <figure><img src="image/coorg-coffee.jpg" alt="Coffee bushes with red berries"><figcaption>A coffee estate</figcaption></figure>
+      <figure><img src="image/coorg-elephant.jpg" alt="An elephant by the Cauvery river"><figcaption>Elephants by the Cauvery</figcaption></figure>
+    </div>
+
+      <div class="facts">
+        <div class="fact"><strong>Best time</strong><br>October to March; monsoon is lush but wet</div>
+        <div class="fact"><strong>How to reach</strong><br>By road from Bengaluru or Mysuru; airports at Mysuru and Mangaluru</div>
+        <div class="fact"><strong>Stay</strong><br>A plantation homestay in Madikeri or Virajpet</div>
+        <div class="fact"><strong>Pack</strong><br>Rain gear and leech socks in monsoon</div>
+      </div>
+
+      <h3>Places to visit in Coorg</h3>
+      <div class="facts">
+        <div class="fact"><strong>Abbey Falls</strong><br>A waterfall about 10 km from Madikeri, surrounded by coffee and spice plantations. Best in the monsoon.</div>
+        <div class="fact"><strong>Raja’s Seat</strong><br>A garden viewpoint in Madikeri. Go at sunset for the best views.</div>
+        <div class="fact"><strong>Madikeri Fort</strong><br>A historic fort with a small museum, in the middle of Madikeri town.</div>
+        <div class="fact"><strong>Dubare Elephant Camp</strong><br>A camp on the banks of the Cauvery river where you can see elephants being bathed and fed.</div>
+        <div class="fact"><strong>Omkareshwara Temple</strong><br>A Shiva temple in Madikeri with an unusual mix of building styles.</div>
+        <div class="fact"><strong>Golden Temple (Bylakuppe)</strong><br>A Tibetan Buddhist monastery. It is a good stop on the way from Bengaluru.</div>
+        <div class="fact"><strong>Cauvery Nisargadhama</strong><br>A forest island on the Cauvery river, good for a family picnic.</div>
+        <div class="fact"><strong>Talakaveri and Bhagamandala</strong><br>The place where the Cauvery river begins, with a temple complex nearby.</div>
+        <div class="fact"><strong>Mandalpatti Viewpoint</strong><br>A viewpoint with wide views over the green hills.</div>
+        <div class="fact"><strong>Honnamana Kere Lake</strong><br>The largest lake in Coorg, with a small temple beside it.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="box">
+
+    <div class="footer-columns">
+
+      <div class="footer-part">
+        <h3>RoamNest</h3>
+        <p>A free website with simple travel information about places, food and travel tips.</p>
+      </div>
+
+      <div class="footer-part">
+        <h3>Pages</h3>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="places.html">Places to visit</a>
+        <a href="food.html">Food</a>
+        <a href="guide.html">Travel guide</a>
+        <!--<a href="news.html">Travel news</a>-->
+      </div>
+
+      <div class="footer-part">
+        <h3>Good to know</h3>
+        <p>Travel details can change. Please check official sources before you travel.</p>
+      </div>
+
+    </div>
+
+    <p class="copyright">© 2026 RoamNest. All rights reserved.</p>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
